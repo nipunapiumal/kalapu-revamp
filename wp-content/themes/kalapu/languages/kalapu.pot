@@ -1,0 +1,1320 @@
+# Copyright (C) 2026 KALAPU
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: KALAPU 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/theme/kalapu\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-30T17:13:04+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: kalapu\n"
+
+#. Theme Name of the theme
+#. Author of the theme
+#: style.css
+msgid "KALAPU"
+msgstr ""
+
+#. Theme URI of the theme
+#: style.css
+msgid "https://kalapu.lk/"
+msgstr ""
+
+#. Description of the theme
+#: style.css
+msgid "Seafood ordering theme for KALAPU, Seafood from Kalpitiya. Needs WooCommerce and no other plugin. Includes dish options, delivery fees by city, and delivery and pickup times."
+msgstr ""
+
+#: 404.php:13
+msgid "This page has swum away"
+msgstr ""
+
+#: 404.php:13
+msgid "The address may have changed. The menu is a good place to start again."
+msgstr ""
+
+#: 404.php:15
+#: template-parts/home/showcase.php:34
+#: templates/about.php:40
+msgid "See the menu"
+msgstr ""
+
+#: footer.php:20
+msgid "Explore"
+msgstr ""
+
+#: footer.php:21
+msgid "Information"
+msgstr ""
+
+#: footer.php:34
+msgid "Get in touch"
+msgstr ""
+
+#: footer.php:42
+msgid "Message us on WhatsApp"
+msgstr ""
+
+#: footer.php:45
+msgid "Menu"
+msgstr ""
+
+#: footer.php:48
+msgid "Close menu"
+msgstr ""
+
+#: footer.php:50
+#: header.php:30
+msgid "Main"
+msgstr ""
+
+#: footer.php:52
+#: header.php:34
+msgid "My account"
+msgstr ""
+
+#: footer.php:59
+#: header.php:33
+#: searchform.php:13
+msgid "Search the menu"
+msgstr ""
+
+#: footer.php:61
+msgid "Close search"
+msgstr ""
+
+#: footer.php:71
+#: inc/checkout.php:309
+msgid "Your order"
+msgstr ""
+
+#: footer.php:72
+msgid "Close cart"
+msgstr ""
+
+#: header.php:22
+msgid "Skip to content"
+msgstr ""
+
+#: header.php:28
+msgid "Open menu"
+msgstr ""
+
+#: inc/assets.php:49
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: inc/assets.php:50
+msgid "Please choose at least one."
+msgstr ""
+
+#: inc/assets.php:51
+#: inc/delivery-slots.php:437
+msgid "Choose a time"
+msgstr ""
+
+#. translators: %d: number of items.
+#: inc/cart-ajax.php:34
+#, php-format
+msgid "%d item in cart"
+msgid_plural "%d items in cart"
+msgstr[0] ""
+msgstr[1] ""
+
+#: inc/cart-ajax.php:82
+msgid "This page was open for a long time. Please reload it and try again."
+msgstr ""
+
+#: inc/cart-ajax.php:89
+msgid "That dish is no longer in your cart."
+msgstr ""
+
+#. translators: %s: dish.
+#: inc/cart-ajax.php:96
+#, php-format
+msgid "You can only have one %s in your cart."
+msgstr ""
+
+#. translators: %s: dish.
+#: inc/cart-ajax.php:109
+#, php-format
+msgid "There are no more portions of %s left."
+msgstr ""
+
+#. translators: %s: dish.
+#: inc/cart-ajax.php:136
+#, php-format
+msgid "One less %s"
+msgstr ""
+
+#. translators: %s: dish.
+#: inc/cart-ajax.php:139
+#, php-format
+msgid "One more %s"
+msgstr ""
+
+#: inc/checkout.php:20
+msgid "Western"
+msgstr ""
+
+#: inc/checkout.php:21
+msgid "Colombo"
+msgstr ""
+
+#: inc/checkout.php:22
+msgid "Gampaha"
+msgstr ""
+
+#: inc/checkout.php:23
+msgid "Kalutara"
+msgstr ""
+
+#: inc/checkout.php:25
+msgid "Central"
+msgstr ""
+
+#: inc/checkout.php:26
+msgid "Kandy"
+msgstr ""
+
+#: inc/checkout.php:27
+msgid "Matale"
+msgstr ""
+
+#: inc/checkout.php:28
+msgid "Nuwara Eliya"
+msgstr ""
+
+#: inc/checkout.php:30
+msgid "Southern"
+msgstr ""
+
+#: inc/checkout.php:31
+msgid "Galle"
+msgstr ""
+
+#: inc/checkout.php:32
+msgid "Matara"
+msgstr ""
+
+#: inc/checkout.php:33
+msgid "Hambantota"
+msgstr ""
+
+#: inc/checkout.php:35
+msgid "Northern"
+msgstr ""
+
+#: inc/checkout.php:36
+msgid "Jaffna"
+msgstr ""
+
+#: inc/checkout.php:37
+msgid "Kilinochchi"
+msgstr ""
+
+#: inc/checkout.php:38
+msgid "Mannar"
+msgstr ""
+
+#: inc/checkout.php:39
+msgid "Vavuniya"
+msgstr ""
+
+#: inc/checkout.php:40
+msgid "Mullaitivu"
+msgstr ""
+
+#: inc/checkout.php:42
+msgid "Eastern"
+msgstr ""
+
+#: inc/checkout.php:43
+msgid "Batticaloa"
+msgstr ""
+
+#: inc/checkout.php:44
+msgid "Ampara"
+msgstr ""
+
+#: inc/checkout.php:45
+msgid "Trincomalee"
+msgstr ""
+
+#: inc/checkout.php:47
+msgid "North Western"
+msgstr ""
+
+#: inc/checkout.php:48
+msgid "Kurunegala"
+msgstr ""
+
+#: inc/checkout.php:49
+msgid "Puttalam"
+msgstr ""
+
+#: inc/checkout.php:51
+msgid "North Central"
+msgstr ""
+
+#: inc/checkout.php:52
+msgid "Anuradhapura"
+msgstr ""
+
+#: inc/checkout.php:53
+msgid "Polonnaruwa"
+msgstr ""
+
+#: inc/checkout.php:55
+msgid "Uva"
+msgstr ""
+
+#: inc/checkout.php:56
+msgid "Badulla"
+msgstr ""
+
+#: inc/checkout.php:57
+msgid "Monaragala"
+msgstr ""
+
+#: inc/checkout.php:59
+msgid "Sabaragamuwa"
+msgstr ""
+
+#: inc/checkout.php:60
+msgid "Ratnapura"
+msgstr ""
+
+#: inc/checkout.php:61
+msgid "Kegalle"
+msgstr ""
+
+#. translators: 1: district, 2: province.
+#: inc/checkout.php:68
+#, php-format
+msgid "%1$s (%2$s Province)"
+msgstr ""
+
+#: inc/checkout.php:83
+#: inc/checkout.php:142
+#: inc/options.php:111
+#: inc/template-tags.php:93
+msgid "Address"
+msgstr ""
+
+#: inc/checkout.php:84
+msgid "House number, street, lane"
+msgstr ""
+
+#: inc/checkout.php:85
+#: inc/checkout.php:151
+#: inc/delivery-cities.php:103
+msgid "City"
+msgstr ""
+
+#: inc/checkout.php:86
+msgid "Postcode"
+msgstr ""
+
+#: inc/checkout.php:88
+#: inc/checkout.php:130
+msgid "Mobile number"
+msgstr ""
+
+#: inc/checkout.php:107
+msgid "District"
+msgstr ""
+
+#: inc/checkout.php:152
+msgid "Choose your city"
+msgstr ""
+
+#: inc/checkout.php:181
+msgid "Notes for the kitchen or driver"
+msgstr ""
+
+#: inc/checkout.php:182
+msgid "Allergies, spice level, landmarks near you"
+msgstr ""
+
+#: inc/checkout.php:215
+#: inc/checkout.php:234
+msgid "Please enter a valid mobile number, for example 077 123 4567."
+msgstr ""
+
+#: inc/checkout.php:220
+msgid "We do not deliver to that city yet. Please choose a city from the list, or choose pickup."
+msgstr ""
+
+#: inc/checkout.php:248
+msgid "We do not deliver to that city yet."
+msgstr ""
+
+#: inc/checkout.php:248
+msgid "Choose your city to see the fee."
+msgstr ""
+
+#: inc/checkout.php:261
+#: inc/checkout.php:282
+#: inc/class-kalapu-city-shipping.php:31
+#: inc/delivery-slots.php:112
+#: inc/delivery-slots.php:154
+#: inc/delivery-slots.php:636
+#: inc/delivery-slots.php:710
+#: inc/setup-page.php:394
+msgid "Delivery"
+msgstr ""
+
+#: inc/checkout.php:261
+msgid "Worked out at checkout from your city"
+msgstr ""
+
+#: inc/checkout.php:282
+#: inc/delivery-slots.php:113
+#: inc/delivery-slots.php:157
+#: inc/delivery-slots.php:637
+#: inc/delivery-slots.php:710
+#: inc/setup-page.php:402
+msgid "Pickup"
+msgstr ""
+
+#: inc/checkout.php:287
+msgid "Delivery method:"
+msgstr ""
+
+#: inc/checkout.php:305
+msgid "Your details"
+msgstr ""
+
+#: inc/checkout.php:307
+msgid "Anything else?"
+msgstr ""
+
+#: inc/class-kalapu-city-shipping.php:23
+msgid "Delivery by city"
+msgstr ""
+
+#: inc/class-kalapu-city-shipping.php:24
+msgid "Charge a delivery fee for each city. Cities that are not listed cannot choose delivery."
+msgstr ""
+
+#: inc/class-kalapu-city-shipping.php:29
+msgid "Name at checkout"
+msgstr ""
+
+#: inc/class-kalapu-city-shipping.php:34
+msgid "Cities and fees"
+msgstr ""
+
+#: inc/class-kalapu-city-shipping.php:36
+msgid "One city per line, then | and the fee. Example: Colombo 03 - Kollupitiya | 300"
+msgstr ""
+
+#: inc/class-kalapu-city-shipping.php:41
+msgid "Free delivery from"
+msgstr ""
+
+#: inc/class-kalapu-city-shipping.php:43
+msgid "Order value for free delivery. Leave empty to always charge."
+msgstr ""
+
+#. translators: %s: lines.
+#: inc/class-kalapu-city-shipping.php:65
+#, php-format
+msgid "The city table was not saved. Please correct: %s"
+msgstr ""
+
+#: inc/class-kalapu-gallery-control.php:45
+msgid "Choose photos"
+msgstr ""
+
+#: inc/class-kalapu-gallery-control.php:46
+msgid "Remove all"
+msgstr ""
+
+#. translators: 1: site, 2: sender.
+#: inc/contact-form.php:50
+#, php-format
+msgid "[%1$s] Message from %2$s"
+msgstr ""
+
+#: inc/contact-form.php:62
+msgid "Thank you. Your message is on its way to us."
+msgstr ""
+
+#: inc/contact-form.php:63
+msgid "This page was open for a long time. Please send your message again."
+msgstr ""
+
+#: inc/contact-form.php:64
+msgid "Please fill in your name, a valid email address and a message."
+msgstr ""
+
+#: inc/contact-form.php:65
+msgid "You have sent several messages already. Please call us or try again in an hour."
+msgstr ""
+
+#: inc/contact-form.php:66
+msgid "Your message could not be sent. Please call us instead."
+msgstr ""
+
+#: inc/contact-form.php:78
+msgid "Your name"
+msgstr ""
+
+#: inc/contact-form.php:79
+#: inc/template-tags.php:90
+msgid "Email"
+msgstr ""
+
+#: inc/contact-form.php:80
+msgid "Phone (optional)"
+msgstr ""
+
+#: inc/contact-form.php:81
+msgid "Message"
+msgstr ""
+
+#: inc/contact-form.php:82
+msgid "Send message"
+msgstr ""
+
+#: inc/customizer.php:96
+msgid "No dish linked (button opens the menu)"
+msgstr ""
+
+#: inc/delivery-cities.php:103
+msgid "Delivery fee"
+msgstr ""
+
+#: inc/delivery-slots.php:52
+#: inc/delivery-slots.php:90
+msgid "Delivery times"
+msgstr ""
+
+#. translators: %s: time zone.
+#: inc/delivery-slots.php:92
+#, php-format
+msgid "Times use the site time zone, now %s. A mode is offered only while a matching shipping method is switched on."
+msgstr ""
+
+#: inc/delivery-slots.php:94
+msgid "Days ahead"
+msgstr ""
+
+#: inc/delivery-slots.php:94
+msgid "How many days ahead customers can order."
+msgstr ""
+
+#: inc/delivery-slots.php:97
+msgid "Closed every"
+msgstr ""
+
+#: inc/delivery-slots.php:105
+msgid "Closed dates"
+msgstr ""
+
+#: inc/delivery-slots.php:105
+msgid "One date per line, as 2027-04-14."
+msgstr ""
+
+#: inc/delivery-slots.php:121
+msgid "Offer"
+msgstr ""
+
+#: inc/delivery-slots.php:122
+msgid "First time"
+msgstr ""
+
+#: inc/delivery-slots.php:123
+msgid "Last time ends"
+msgstr ""
+
+#: inc/delivery-slots.php:124
+msgid "Length of each time (minutes)"
+msgstr ""
+
+#: inc/delivery-slots.php:125
+#: inc/dish-options.php:452
+msgid "Notice needed (minutes)"
+msgstr ""
+
+#: inc/delivery-slots.php:125
+msgid "The shortest gap between ordering and the start of a time."
+msgstr ""
+
+#: inc/delivery-slots.php:126
+msgid "Orders per time"
+msgstr ""
+
+#: inc/delivery-slots.php:126
+msgid "0 means no limit."
+msgstr ""
+
+#. translators: %s: date.
+#: inc/delivery-slots.php:306
+#, php-format
+msgid "Today, %s"
+msgstr ""
+
+#. translators: %s: date.
+#: inc/delivery-slots.php:309
+#, php-format
+msgid "Tomorrow, %s"
+msgstr ""
+
+#: inc/delivery-slots.php:416
+msgid "When would you like it?"
+msgstr ""
+
+#: inc/delivery-slots.php:417
+#: inc/delivery-slots.php:635
+msgid "Delivery or pickup"
+msgstr ""
+
+#: inc/delivery-slots.php:423
+msgid "Collect from"
+msgstr ""
+
+#: inc/delivery-slots.php:427
+#: inc/delivery-slots.php:639
+msgid "Date"
+msgstr ""
+
+#: inc/delivery-slots.php:435
+msgid "Time"
+msgstr ""
+
+#: inc/delivery-slots.php:444
+#: inc/delivery-slots.php:466
+msgid "There are no times open for online orders at the moment."
+msgstr ""
+
+#: inc/delivery-slots.php:468
+msgid "Every time on this day is taken. Please choose another date."
+msgstr ""
+
+#: inc/delivery-slots.php:496
+msgid "Please choose delivery or pickup."
+msgstr ""
+
+#: inc/delivery-slots.php:500
+msgid "Please choose a date we are open."
+msgstr ""
+
+#: inc/delivery-slots.php:504
+msgid "Please choose a time."
+msgstr ""
+
+#: inc/delivery-slots.php:512
+msgid "That time is no longer available. Please choose another one."
+msgstr ""
+
+#: inc/delivery-slots.php:577
+msgid "Please use the checkout page to choose a delivery or pickup time."
+msgstr ""
+
+#: inc/delivery-slots.php:597
+msgid "Pickup time"
+msgstr ""
+
+#: inc/delivery-slots.php:597
+msgid "Delivery time"
+msgstr ""
+
+#: inc/delivery-slots.php:632
+msgid "Delivery or pickup time"
+msgstr ""
+
+#: inc/delivery-slots.php:633
+msgid "Not set"
+msgstr ""
+
+#: inc/delivery-slots.php:640
+msgid "From"
+msgstr ""
+
+#: inc/delivery-slots.php:641
+msgid "Until"
+msgstr ""
+
+#: inc/delivery-slots.php:692
+msgid "Wanted for"
+msgstr ""
+
+#. translators: %s: option name.
+#: inc/dish-options.php:120
+#, php-format
+msgid "Your choice for \"%s\" is not available. Please choose again."
+msgstr ""
+
+#. translators: %s: option name.
+#: inc/dish-options.php:123
+#, php-format
+msgid "Please choose an option for \"%s\"."
+msgstr ""
+
+#. translators: 1: choice, 2: price.
+#: inc/dish-options.php:170
+#, php-format
+msgid "%1$s (+%2$s each)"
+msgstr ""
+
+#. translators: 1: choice, 2: price.
+#: inc/dish-options.php:172
+#, php-format
+msgid "%1$s (+%2$s)"
+msgstr ""
+
+#: inc/dish-options.php:191
+#: inc/dish-options.php:491
+msgid "Required"
+msgstr ""
+
+#: inc/dish-options.php:191
+msgid "Optional"
+msgstr ""
+
+#: inc/dish-options.php:194
+msgid "Choose…"
+msgstr ""
+
+#: inc/dish-options.php:211
+msgid "No thanks"
+msgstr ""
+
+#: inc/dish-options.php:232
+#: inc/dish-options.php:235
+msgid "Total"
+msgstr ""
+
+#: inc/dish-options.php:241
+msgid "Choose options"
+msgstr ""
+
+#. translators: %s: dish name.
+#: inc/dish-options.php:309
+#, php-format
+msgid "The choices for %s need to be made again. Please remove it and add it once more."
+msgstr ""
+
+#: inc/dish-options.php:432
+msgid "Dish options"
+msgstr ""
+
+#: inc/dish-options.php:453
+msgid "For dishes that take longer to prepare. Times that start sooner are not offered when this dish is in the cart. Empty uses the normal notice."
+msgstr ""
+
+#: inc/dish-options.php:464
+msgid "Let customers choose sides, sauces or extras. An extra price can be charged once for the line or for every item ordered."
+msgstr ""
+
+#: inc/dish-options.php:466
+msgid "Add a choice group"
+msgstr ""
+
+#: inc/dish-options.php:487
+msgid "Group name, e.g. Choose your side"
+msgstr ""
+
+#: inc/dish-options.php:488
+msgid "One choice (buttons)"
+msgstr ""
+
+#: inc/dish-options.php:489
+msgid "One choice (dropdown)"
+msgstr ""
+
+#: inc/dish-options.php:490
+msgid "Several choices"
+msgstr ""
+
+#: inc/dish-options.php:492
+msgid "Choice"
+msgstr ""
+
+#: inc/dish-options.php:493
+msgid "Extra price"
+msgstr ""
+
+#: inc/dish-options.php:494
+msgid "once per line"
+msgstr ""
+
+#: inc/dish-options.php:495
+msgid "for each item"
+msgstr ""
+
+#: inc/dish-options.php:496
+msgid "Add choice"
+msgstr ""
+
+#: inc/dish-options.php:497
+msgid "Remove"
+msgstr ""
+
+#: inc/dish-options.php:498
+msgid "Remove group"
+msgstr ""
+
+#: inc/dish-options.php:499
+msgid "Move up"
+msgstr ""
+
+#: inc/options.php:27
+msgid "Home: opening"
+msgstr ""
+
+#: inc/options.php:29
+#: inc/options.php:68
+#: inc/options.php:79
+#: inc/options.php:89
+#: inc/options.php:101
+msgid "Title"
+msgstr ""
+
+#: inc/options.php:30
+#: inc/options.php:69
+#: inc/options.php:80
+msgid "Text"
+msgstr ""
+
+#: inc/options.php:31
+#: inc/options.php:70
+#: inc/options.php:81
+msgid "Photo"
+msgstr ""
+
+#: inc/options.php:32
+msgid "Video (optional, not loaded on phones)"
+msgstr ""
+
+#: inc/options.php:33
+#: inc/options.php:82
+msgid "Button label"
+msgstr ""
+
+#: inc/options.php:34
+msgid "Button link (empty = menu)"
+msgstr ""
+
+#: inc/options.php:38
+msgid "Home: three-dish showcase"
+msgstr ""
+
+#: inc/options.php:40
+msgid "First: title"
+msgstr ""
+
+#: inc/options.php:41
+msgid "First: text"
+msgstr ""
+
+#: inc/options.php:42
+msgid "First: dish"
+msgstr ""
+
+#: inc/options.php:43
+msgid "First: photo"
+msgstr ""
+
+#: inc/options.php:44
+msgid "Second: title"
+msgstr ""
+
+#: inc/options.php:45
+msgid "Second: text"
+msgstr ""
+
+#: inc/options.php:46
+msgid "Second: dish"
+msgstr ""
+
+#: inc/options.php:47
+msgid "Second: photo"
+msgstr ""
+
+#: inc/options.php:48
+msgid "Third: title"
+msgstr ""
+
+#: inc/options.php:49
+msgid "Third: text"
+msgstr ""
+
+#: inc/options.php:50
+msgid "Third: dish"
+msgstr ""
+
+#: inc/options.php:51
+msgid "Third: photo"
+msgstr ""
+
+#: inc/options.php:55
+msgid "Home: menu sections"
+msgstr ""
+
+#: inc/options.php:57
+msgid "Categories: title"
+msgstr ""
+
+#: inc/options.php:58
+msgid "Signature dishes: title"
+msgstr ""
+
+#: inc/options.php:59
+msgid "Signature dishes: text"
+msgstr ""
+
+#: inc/options.php:60
+msgid "Signature dishes: how many"
+msgstr ""
+
+#: inc/options.php:61
+msgid "Best sellers: title"
+msgstr ""
+
+#: inc/options.php:62
+msgid "Best sellers: how many (0 hides the section)"
+msgstr ""
+
+#: inc/options.php:66
+msgid "Home: story"
+msgstr ""
+
+#: inc/options.php:71
+msgid "Link label"
+msgstr ""
+
+#: inc/options.php:72
+msgid "Link (empty = About page)"
+msgstr ""
+
+#: inc/options.php:76
+msgid "Home: promotion banner"
+msgstr ""
+
+#: inc/options.php:78
+msgid "Show the banner"
+msgstr ""
+
+#: inc/options.php:83
+msgid "Button link (empty = Sawan category)"
+msgstr ""
+
+#: inc/options.php:87
+msgid "Home: how ordering works"
+msgstr ""
+
+#: inc/options.php:90
+msgid "Step 1: title"
+msgstr ""
+
+#: inc/options.php:91
+msgid "Step 1: text"
+msgstr ""
+
+#: inc/options.php:92
+msgid "Step 2: title"
+msgstr ""
+
+#: inc/options.php:93
+msgid "Step 2: text"
+msgstr ""
+
+#: inc/options.php:94
+msgid "Step 3: title"
+msgstr ""
+
+#: inc/options.php:95
+msgid "Step 3: text"
+msgstr ""
+
+#: inc/options.php:99
+msgid "Home: Instagram gallery"
+msgstr ""
+
+#: inc/options.php:102
+msgid "Handle"
+msgstr ""
+
+#: inc/options.php:103
+msgid "Photos (section is hidden while empty)"
+msgstr ""
+
+#: inc/options.php:107
+msgid "Contact details"
+msgstr ""
+
+#: inc/options.php:109
+#: inc/template-tags.php:84
+msgid "Phone"
+msgstr ""
+
+#: inc/options.php:110
+msgid "Email shown to visitors, and where the contact form sends messages"
+msgstr ""
+
+#: inc/options.php:112
+msgid "Opening hours"
+msgstr ""
+
+#: inc/options.php:113
+msgid "Instagram link"
+msgstr ""
+
+#: inc/options.php:114
+msgid "Facebook link"
+msgstr ""
+
+#: inc/options.php:115
+msgid "WhatsApp number, with country code"
+msgstr ""
+
+#: inc/options.php:116
+msgid "WhatsApp opening message (optional)"
+msgstr ""
+
+#: inc/options.php:117
+msgid "Show a floating WhatsApp button"
+msgstr ""
+
+#: inc/options.php:121
+msgid "Footer"
+msgstr ""
+
+#: inc/options.php:123
+msgid "Short description"
+msgstr ""
+
+#: inc/options.php:124
+msgid "Copyright holder"
+msgstr ""
+
+#: inc/options.php:128
+msgid "Shop and checkout"
+msgstr ""
+
+#: inc/options.php:130
+msgid "Message above the header (empty = hidden)"
+msgstr ""
+
+#: inc/options.php:131
+msgid "Show rupee prices as \"Rs.\""
+msgstr ""
+
+#: inc/options.php:132
+msgid "Ask for province and district at checkout (optional for the customer)"
+msgstr ""
+
+#: inc/setup-page.php:45
+msgid "Pages"
+msgstr ""
+
+#: inc/setup-page.php:45
+msgid "Creates Home, About, Seafood categories, Contact, Questions and answers, Terms and Privacy when they do not exist, and sets the home page if none is chosen."
+msgstr ""
+
+#: inc/setup-page.php:46
+msgid "Menus"
+msgstr ""
+
+#: inc/setup-page.php:46
+msgid "Creates the header and footer menus for places that have none."
+msgstr ""
+
+#: inc/setup-page.php:47
+msgid "KALAPU contact details"
+msgstr ""
+
+#: inc/setup-page.php:47
+msgid "Fills empty contact fields with the address, phone, WhatsApp, hours and social links shown on kalapu.lk."
+msgstr ""
+
+#: inc/setup-page.php:51
+#: inc/woocommerce.php:124
+msgid "Menu categories"
+msgstr ""
+
+#: inc/setup-page.php:51
+msgid "Creates the KALAPU menu categories that do not exist, with the same addresses as on kalapu.lk. Run this before importing the products."
+msgstr ""
+
+#: inc/setup-page.php:52
+msgid "Sri Lankan store settings"
+msgstr ""
+
+#: inc/setup-page.php:52
+msgid "Changes WooCommerce to Sri Lankan rupees, sales in Sri Lanka only, billing address used for delivery, guest checkout on, reviews off, and the Colombo time zone."
+msgstr ""
+
+#: inc/setup-page.php:53
+msgid "Delivery and pickup"
+msgstr ""
+
+#: inc/setup-page.php:53
+msgid "Adds a \"Sri Lanka\" shipping zone with the KALAPU city fees and pickup, when Sri Lanka has no zone yet."
+msgstr ""
+
+#: inc/setup-page.php:54
+msgid "Cart and checkout pages"
+msgstr ""
+
+#: inc/setup-page.php:54
+msgid "Replaces the cart and checkout blocks that WooCommerce adds by default with its classic cart and checkout. Needed for delivery times and dish options. Other content on those pages is kept."
+msgstr ""
+
+#: inc/setup-page.php:55
+msgid "Home page dishes"
+msgstr ""
+
+#: inc/setup-page.php:55
+msgid "Links the three-dish showcase to imported dishes and gives categories without a photo one from their dishes. Import the products first."
+msgstr ""
+
+#: inc/setup-page.php:61
+#: inc/setup-page.php:77
+msgid "KALAPU setup"
+msgstr ""
+
+#: inc/setup-page.php:79
+msgid "Install and activate WooCommerce first. It is the only plugin this theme needs."
+msgstr ""
+
+#: inc/setup-page.php:88
+msgid "Choose what to prepare. Existing pages, menus, zones and texts are left as they are. You can run this again at any time."
+msgstr ""
+
+#: inc/setup-page.php:96
+msgid "Run setup"
+msgstr ""
+
+#: inc/setup-page.php:116
+msgid "Nothing was chosen."
+msgstr ""
+
+#. translators: %s: page.
+#: inc/setup-page.php:132
+#, php-format
+msgid "Kept the page \"%s\"."
+msgstr ""
+
+#. translators: %s: page.
+#: inc/setup-page.php:149
+#, php-format
+msgid "Created the page \"%s\"."
+msgstr ""
+
+#. translators: %s: page.
+#: inc/setup-page.php:149
+#, php-format
+msgid "Could not create the page \"%s\"."
+msgstr ""
+
+#: inc/setup-page.php:159
+msgid "Renamed the shop page to \"Menu\". Its address stays the same."
+msgstr ""
+
+#: inc/setup-page.php:165
+msgid "Set the home page."
+msgstr ""
+
+#. translators: %s: menu.
+#: inc/setup-page.php:220
+#, php-format
+msgid "Kept the menu \"%s\"."
+msgstr ""
+
+#. translators: %s: menu.
+#: inc/setup-page.php:244
+#, php-format
+msgid "Created the menu \"%s\"."
+msgstr ""
+
+#. translators: %d: number of fields.
+#: inc/setup-page.php:273
+#, php-format
+msgid "Filled %d empty contact fields. Check them under Appearance > Customize > KALAPU."
+msgstr ""
+
+#. translators: %d: number of categories.
+#: inc/setup-page.php:315
+#, php-format
+msgid "Created %d menu categories."
+msgstr ""
+
+#: inc/setup-page.php:360
+msgid "Updated the store settings for Sri Lanka."
+msgstr ""
+
+#. translators: %s: zone.
+#: inc/setup-page.php:373
+#, php-format
+msgid "Kept the shipping zone \"%s\"."
+msgstr ""
+
+#: inc/setup-page.php:408
+msgid "Added the shipping zone \"Sri Lanka\" with city fees and pickup."
+msgstr ""
+
+#. translators: %s: page.
+#: inc/setup-page.php:425
+#, php-format
+msgid "The %s page needs no change."
+msgstr ""
+
+#. translators: %s: page.
+#: inc/setup-page.php:441
+#, php-format
+msgid "Changed the %s page to the classic version."
+msgstr ""
+
+#. translators: 1: dishes, 2: categories.
+#: inc/setup-page.php:487
+#, php-format
+msgid "Linked %1$d showcase dishes and gave %2$d categories a photo."
+msgstr ""
+
+#: inc/setup.php:49
+msgid "Header"
+msgstr ""
+
+#: inc/setup.php:50
+msgid "Footer: explore"
+msgstr ""
+
+#: inc/setup.php:51
+msgid "Footer: information"
+msgstr ""
+
+#: inc/template-tags.php:87
+msgid "WhatsApp"
+msgstr ""
+
+#: inc/template-tags.php:87
+msgid "Send us a message"
+msgstr ""
+
+#: inc/template-tags.php:96
+msgid "Open"
+msgstr ""
+
+#: inc/woocommerce.php:23
+msgid "Breadcrumb"
+msgstr ""
+
+#. translators: %s: price.
+#: inc/woocommerce.php:38
+#, php-format
+msgid "From %s"
+msgstr ""
+
+#: inc/woocommerce.php:90
+msgid "Sold out"
+msgstr ""
+
+#: inc/woocommerce.php:125
+msgid "Everything"
+msgstr ""
+
+#: inc/woocommerce.php:131
+msgid "Search and filter"
+msgstr ""
+
+#: inc/woocommerce.php:140
+msgid "Dish"
+msgstr ""
+
+#: inc/woocommerce.php:140
+msgid "Crab, biriyani, salad"
+msgstr ""
+
+#: inc/woocommerce.php:141
+msgid "Price from"
+msgstr ""
+
+#: inc/woocommerce.php:142
+msgid "Price to"
+msgstr ""
+
+#: inc/woocommerce.php:143
+msgid "Available now"
+msgstr ""
+
+#: inc/woocommerce.php:147
+msgid "Show dishes"
+msgstr ""
+
+#: inc/woocommerce.php:149
+msgid "Clear"
+msgstr ""
+
+#: inc/woocommerce.php:198
+msgid "You may also like"
+msgstr ""
+
+#: inc/woocommerce.php:207
+msgid "Place order"
+msgstr ""
+
+#. translators: %s: search words.
+#: index.php:14
+#, php-format
+msgid "Results for \"%s\""
+msgstr ""
+
+#: index.php:18
+msgid "News"
+msgstr ""
+
+#: index.php:35
+msgid "Nothing was found here."
+msgstr ""
+
+#: searchform.php:14
+msgid "What would you like to eat?"
+msgstr ""
+
+#: searchform.php:18
+msgid "Search"
+msgstr ""
+
+#: template-parts/home/dishes.php:41
+msgid "See the whole menu"
+msgstr ""
+
+#: template-parts/home/showcase.php:10
+msgid "Three dishes to know us by"
+msgstr ""
+
+#. translators: %s: dish name.
+#: template-parts/home/showcase.php:32
+#, php-format
+msgid "Order %s"
+msgstr ""
+
+#. Template Name of the theme
+msgid "About KALAPU"
+msgstr ""
+
+#. Template Name of the theme
+msgid "Seafood categories"
+msgstr ""
+
+#. translators: %d: number of dishes.
+#: templates/categories.php:29
+#, php-format
+msgid "%d dish"
+msgid_plural "%d dishes"
+msgstr[0] ""
+msgstr[1] ""
+
+#. Template Name of the theme
+msgid "Contact"
+msgstr ""

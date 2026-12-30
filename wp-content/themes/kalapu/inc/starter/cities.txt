@@ -1,0 +1,66 @@
+Angoda | 300
+Athurugiriya | 750
+Battaramulla | 400
+Boralugoda | 750
+Borelesgamuwa | 600
+Colombo 01 - Fort | 250
+Colombo 02 - Slave Island | 250
+Colombo 03 - Kollupitiya | 300
+Colombo 04 - Bambalapitiya | 300
+Colombo 05 - Narahenpita & Havelock | 300
+Colombo 06 - Wellawatta | 300
+Colombo 07 - Cinnamon Garden | 250
+Colombo 08 - Borella | 250
+Colombo 09 - Dematagoda | 250
+Colombo 10 - Maradana & Panchikawatte | 250
+Colombo 11 - Pettah | 250
+Colombo 12 - Aluthkade | 250
+Colombo 13 - Kotahena & Kochchikade | 250
+Colombo 14 - Grandpass | 250
+Colombo 15 - Mattakkuliya & Modara | 250
+Dehiwala | 400
+Gothatuwa & IDH | 300
+Hiripitiya | 800
+Hokandara | 750
+Homagama | 850
+Kadawatha | 650
+Kaduwela | 750
+Kalubowila | 350
+Kandana | 650
+Kelaniya | 350
+Kesbewa | 750
+Kiribathgoda | 350
+Kohuwala | 350
+Kolonnawa | 250
+Kotikawatta | 300
+Kottawa | 700
+Kotte | 350
+Mabola | 350
+Madapatha | 850
+Maharagama | 600
+Makola | 600
+Malabe | 700
+Mirihana | 400
+Moratuwa | 750
+Mount-Lavinia | 600
+Mulleriyawa New Town | 400
+Nawala | 300
+Nugegoda | 350
+Pagoda | 350
+Pannipitiya | 650
+Pelawatta | 400
+Peliyagoda | 300
+Pepiliyana | 400
+Piliyandala | 750
+Polpithimukalana | 750
+Rajagiriya | 300
+Rathmalana | 650
+Rukmale | 750
+Siddamulla | 800
+Siyabalape | 750
+Thalawathugoda | 600
+Udahamulla | 400
+Walisara - Ja Ela | 600
+Walpola | 350
+Wattala | 300
+Wellampitiya | 300

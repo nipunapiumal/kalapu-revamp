@@ -1,0 +1,35 @@
+2026-12-30T16:45:27+00:00 INFO Email "admin_payment_gateway_enabled" sent CONTEXT: {"email_type":"admin_payment_gateway_enabled","status":"sent","recipient":"nipuna","WC_Gateway_COD":null}
+2026-12-30T16:45:27+00:00 INFO Email "admin_payment_gateway_enabled" sent CONTEXT: {"email_type":"admin_payment_gateway_enabled","status":"sent","recipient":"nipuna","WC_Gateway_BACS":null}
+2026-12-30T17:06:18+00:00 INFO Email "new_order" for order #426 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"nipuna","order":426}
+2026-12-30T17:06:18+00:00 INFO Email "customer_processing_order" for order #426 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":426}
+2026-12-30T17:06:19+00:00 INFO Email "new_order" for order #427 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"nipuna","order":427}
+2026-12-30T17:06:19+00:00 INFO Email "customer_processing_order" for order #427 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":427}
+2026-12-30T17:06:21+00:00 INFO Email "new_order" for order #428 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"nipuna","order":428}
+2026-12-30T17:06:21+00:00 INFO Email "customer_on_hold_order" for order #428 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"guest","order":428}
+2026-12-30T17:07:11+00:00 INFO Email "new_order" for order #429 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"nipuna","order":429}
+2026-12-30T17:07:11+00:00 INFO Email "customer_processing_order" for order #429 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":429}
+2026-12-30T17:07:14+00:00 INFO Email "new_order" for order #430 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"nipuna","order":430}
+2026-12-30T17:07:14+00:00 INFO Email "customer_processing_order" for order #430 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":430}
+2026-12-30T17:07:14+00:00 INFO Email "new_order" for order #431 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"nipuna","order":431}
+2026-12-30T17:07:14+00:00 INFO Email "customer_on_hold_order" for order #431 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"guest","order":431}
+2026-12-30T17:08:29+00:00 INFO Email "new_order" for order #432 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"nipuna","order":432}
+2026-12-30T17:08:29+00:00 INFO Email "customer_processing_order" for order #432 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":432}
+2026-12-30T17:08:35+00:00 INFO Email "new_order" for order #433 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"nipuna","order":433}
+2026-12-30T17:08:35+00:00 INFO Email "customer_processing_order" for order #433 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":433}
+2026-12-30T17:08:37+00:00 INFO Email "new_order" for order #434 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"nipuna","order":434}
+2026-12-30T17:08:37+00:00 INFO Email "customer_on_hold_order" for order #434 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"guest","order":434}
+2026-12-30T17:10:43+00:00 INFO Email "new_order" for order #437 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"nipuna","order":437}
+2026-12-30T17:10:43+00:00 INFO Email "customer_processing_order" for order #437 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":437}
+2026-12-30T17:10:51+00:00 INFO Email "new_order" for order #438 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"nipuna","order":438}
+2026-12-30T17:10:51+00:00 INFO Email "customer_processing_order" for order #438 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":438}
+2026-12-30T17:10:56+00:00 INFO Email "new_order" for order #439 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"nipuna","order":439}
+2026-12-30T17:10:56+00:00 INFO Email "customer_processing_order" for order #439 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":439}
+2026-12-30T17:10:59+00:00 INFO Email "new_order" for order #440 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"nipuna","order":440}
+2026-12-30T17:10:59+00:00 INFO Email "customer_processing_order" for order #440 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":440}
+2026-12-30T17:11:30+00:00 INFO Email "customer_completed_order" for order #438 sent CONTEXT: {"email_type":"customer_completed_order","status":"sent","recipient":"guest","order":438}
+2026-12-30T17:13:16+00:00 INFO Email "new_order" for order #442 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"nipuna","order":442}
+2026-12-30T17:13:16+00:00 INFO Email "customer_processing_order" for order #442 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":442}
+2026-12-30T17:13:17+00:00 INFO Email "new_order" for order #443 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"nipuna","order":443}
+2026-12-30T17:13:17+00:00 INFO Email "customer_processing_order" for order #443 sent CONTEXT: {"email_type":"customer_processing_order","status":"sent","recipient":"guest","order":443}
+2026-12-30T17:13:19+00:00 INFO Email "new_order" for order #444 sent CONTEXT: {"email_type":"new_order","status":"sent","recipient":"nipuna","order":444}
+2026-12-30T17:13:19+00:00 INFO Email "customer_on_hold_order" for order #444 sent CONTEXT: {"email_type":"customer_on_hold_order","status":"sent","recipient":"guest","order":444}
