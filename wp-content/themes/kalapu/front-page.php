@@ -7,6 +7,15 @@
 
 defined( 'ABSPATH' ) || exit;
 
+if ( kalapu_is_build() ) {
+	get_header( 'build' );
+	echo '<main id="main" class="bd-track" tabindex="-1">';
+	get_template_part( 'template-parts/home/build' );
+	echo '</main>';
+	get_footer( 'build' );
+	return;
+}
+
 get_header();
 echo '<main id="main" class="site-main home-page" tabindex="-1">';
 get_template_part( 'template-parts/home/hero' );

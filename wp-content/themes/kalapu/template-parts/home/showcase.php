@@ -1,14 +1,18 @@
 <?php
 /**
- * Home: three dishes, one at a time while scrolling.
+ * Home: three dishes, one at a time while scrolling, with a film that follows the scroll position.
  *
  * @package Kalapu
  */
 
 defined( 'ABSPATH' ) || exit;
+$kalapu_film = kalapu_showcase_film();
 ?>
-<section class="showcase" aria-label="<?php esc_attr_e( 'Three dishes to know us by', 'kalapu' ); ?>">
+<section class="showcase" aria-label="<?php esc_attr_e( 'Three dishes to know us by', 'kalapu' ); ?>"<?php echo $kalapu_film ? ' data-film="' . esc_url( $kalapu_film['wide'] ) . '" data-film-phone="' . esc_url( $kalapu_film['phone'] ) . '"' : ''; ?>>
 	<div class="showcase__stage">
+		<?php if ( $kalapu_film ) : ?>
+			<video class="showcase__film" muted playsinline disablepictureinpicture preload="none" aria-hidden="true" tabindex="-1"></video>
+		<?php endif; ?>
 		<?php
 		for ( $kalapu_i = 1; $kalapu_i <= 3; $kalapu_i++ ) :
 			if ( ! kalapu_opt( "show{$kalapu_i}_title" ) ) {

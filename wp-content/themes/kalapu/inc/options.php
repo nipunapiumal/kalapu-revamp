@@ -3,7 +3,7 @@
  * Every editable setting, described once. The Customizer builds its controls from this
  * list, and kalapu_opt() reads defaults from it.
  *
- * Field: key => array( type, label, default ).
+ * Field: key => array( type, label, default ). A select has its choices as a fourth item.
  *
  * @package Kalapu
  */
@@ -23,8 +23,46 @@ function kalapu_settings() {
 		return $cache;
 	}
 	$settings = array(
+		'build'    => array(
+			__( 'Home: layout and three dishes', 'kalapu' ),
+			array(
+				'home_layout'   => array(
+					'select',
+					__( 'Home page layout', 'kalapu' ),
+					'build',
+					array(
+						'build' => __( 'Three dishes', 'kalapu' ),
+						'full'  => __( 'Full page', 'kalapu' ),
+					),
+				),
+				'show1_product' => array( 'product', __( 'First: dish (used by both layouts)', 'kalapu' ), 0 ),
+				'build1_tab'    => array( 'text', __( 'First: tab', 'kalapu' ), 'Crab' ),
+				'build1_title'  => array( 'textarea', __( 'First: title, on two lines', 'kalapu' ), "Crab, the\nKalpitiya way" ),
+				'build1_text'   => array( 'textarea', __( 'First: text', 'kalapu' ), 'Crab curry. Pol sambol. Thati paan.' ),
+				'build1_end'    => array( 'image', __( 'First: your own picture of the finished dish (optional). Wide, dark, with the food on the right. The supplied film stops when you change it.', 'kalapu' ), 0 ),
+				'build1_start'  => array( 'image', __( 'First: your own picture of the empty plate (optional)', 'kalapu' ), 0 ),
+				'build1_video'  => array( 'video', __( 'First: your own film (optional), from the empty plate to the finished dish', 'kalapu' ), 0 ),
+				'build1_phone'  => array( 'video', __( 'First: a smaller copy of your film for phones (optional)', 'kalapu' ), 0 ),
+				'show2_product' => array( 'product', __( 'Second: dish (used by both layouts)', 'kalapu' ), 0 ),
+				'build2_tab'    => array( 'text', __( 'Second: tab', 'kalapu' ), 'Prawns' ),
+				'build2_title'  => array( 'textarea', __( 'Second: title, on two lines', 'kalapu' ), "King prawns\noff the coals" ),
+				'build2_text'   => array( 'textarea', __( 'Second: text', 'kalapu' ), 'Char-grilled. Garlic sauce. Your choice of side.' ),
+				'build2_end'    => array( 'image', __( 'Second: your own picture of the finished dish (optional). Wide, dark, with the food on the right. The supplied film stops when you change it.', 'kalapu' ), 0 ),
+				'build2_start'  => array( 'image', __( 'Second: your own picture of the empty plate (optional)', 'kalapu' ), 0 ),
+				'build2_video'  => array( 'video', __( 'Second: your own film (optional), from the empty plate to the finished dish', 'kalapu' ), 0 ),
+				'build2_phone'  => array( 'video', __( 'Second: a smaller copy of your film for phones (optional)', 'kalapu' ), 0 ),
+				'show3_product' => array( 'product', __( 'Third: dish (used by both layouts)', 'kalapu' ), 0 ),
+				'build3_tab'    => array( 'text', __( 'Third: tab', 'kalapu' ), 'Sawan' ),
+				'build3_title'  => array( 'textarea', __( 'Third: title, on two lines', 'kalapu' ), "A sawan for\nthe whole table" ),
+				'build3_text'   => array( 'textarea', __( 'Third: text', 'kalapu' ), 'Basmati rice. Prawn satay. Fried eggs.' ),
+				'build3_end'    => array( 'image', __( 'Third: your own picture of the finished dish (optional). Wide, dark, with the food on the right. The supplied film stops when you change it.', 'kalapu' ), 0 ),
+				'build3_start'  => array( 'image', __( 'Third: your own picture of the empty plate (optional)', 'kalapu' ), 0 ),
+				'build3_video'  => array( 'video', __( 'Third: your own film (optional), from the empty plate to the finished dish', 'kalapu' ), 0 ),
+				'build3_phone'  => array( 'video', __( 'Third: a smaller copy of your film for phones (optional)', 'kalapu' ), 0 ),
+			),
+		),
 		'hero'     => array(
-			__( 'Home: opening', 'kalapu' ),
+			__( 'Full page: opening', 'kalapu' ),
 			array(
 				'hero_title'  => array( 'textarea', __( 'Title', 'kalapu' ), "From the lagoon\nto your table" ),
 				'hero_text'   => array( 'textarea', __( 'Text', 'kalapu' ), 'Crab, prawns and reef fish from the Kalpitiya fishing community, cooked in Colombo and delivered to your door.' ),
@@ -35,24 +73,24 @@ function kalapu_settings() {
 			),
 		),
 		'showcase' => array(
-			__( 'Home: three-dish showcase', 'kalapu' ),
+			__( 'Full page: three-dish showcase', 'kalapu' ),
 			array(
-				'show1_title'   => array( 'text', __( 'First: title', 'kalapu' ), 'Crab, the Kalpitiya way' ),
-				'show1_text'    => array( 'textarea', __( 'First: text', 'kalapu' ), 'Crab curry with pol sambol and thati paan, the local bread baked in a wood-fired oven.' ),
-				'show1_product' => array( 'product', __( 'First: dish', 'kalapu' ), 0 ),
-				'show1_image'   => array( 'image', __( 'First: photo', 'kalapu' ), 0 ),
-				'show2_title'   => array( 'text', __( 'Second: title', 'kalapu' ), 'King prawns off the coals' ),
-				'show2_text'    => array( 'textarea', __( 'Second: text', 'kalapu' ), 'Char-grilled in the shell with garlic sauce and a side of your choice.' ),
-				'show2_product' => array( 'product', __( 'Second: dish', 'kalapu' ), 0 ),
-				'show2_image'   => array( 'image', __( 'Second: photo', 'kalapu' ), 0 ),
-				'show3_title'   => array( 'text', __( 'Third: title', 'kalapu' ), 'A sawan for the whole table' ),
-				'show3_text'    => array( 'textarea', __( 'Third: text', 'kalapu' ), 'One platter of basmati rice, prawn satay and fried eggs, for four, six or eight.' ),
-				'show3_product' => array( 'product', __( 'Third: dish', 'kalapu' ), 0 ),
-				'show3_image'   => array( 'image', __( 'Third: photo', 'kalapu' ), 0 ),
+				'show1_title' => array( 'text', __( 'First: title', 'kalapu' ), 'Crab, the Kalpitiya way' ),
+				'show1_text'  => array( 'textarea', __( 'First: text', 'kalapu' ), 'Crab curry with pol sambol and thati paan, the local bread baked in a wood-fired oven.' ),
+				'show1_image' => array( 'image', __( 'First: photo', 'kalapu' ), 0 ),
+				'show2_title' => array( 'text', __( 'Second: title', 'kalapu' ), 'King prawns off the coals' ),
+				'show2_text'  => array( 'textarea', __( 'Second: text', 'kalapu' ), 'Char-grilled in the shell with garlic sauce and a side of your choice.' ),
+				'show2_image' => array( 'image', __( 'Second: photo', 'kalapu' ), 0 ),
+				'show3_title' => array( 'text', __( 'Third: title', 'kalapu' ), 'A sawan for the whole table' ),
+				'show3_text'  => array( 'textarea', __( 'Third: text', 'kalapu' ), 'One platter of basmati rice, prawn satay and fried eggs, for four, six or eight.' ),
+				'show3_image' => array( 'image', __( 'Third: photo', 'kalapu' ), 0 ),
+				'film_on'     => array( 'checkbox', __( 'Play a film while visitors scroll. The supplied film shows the three original photos, so it switches off when you change one of them.', 'kalapu' ), true ),
+				'film_wide'   => array( 'video', __( 'Your own film (optional): three equal parts, one per dish, with the food on the right', 'kalapu' ), 0 ),
+				'film_phone'  => array( 'video', __( 'Your own film for phones (optional): almost square', 'kalapu' ), 0 ),
 			),
 		),
 		'menus'    => array(
-			__( 'Home: menu sections', 'kalapu' ),
+			__( 'Full page: menu sections', 'kalapu' ),
 			array(
 				'cats_title'      => array( 'text', __( 'Categories: title', 'kalapu' ), 'What are you hungry for?' ),
 				'signature_title' => array( 'text', __( 'Signature dishes: title', 'kalapu' ), 'Signature dishes' ),
@@ -63,7 +101,7 @@ function kalapu_settings() {
 			),
 		),
 		'story'    => array(
-			__( 'Home: story', 'kalapu' ),
+			__( 'Full page: story', 'kalapu' ),
 			array(
 				'story_title' => array( 'text', __( 'Title', 'kalapu' ), 'It started in a camp kitchen by the lagoon' ),
 				'story_text'  => array( 'textarea', __( 'Text', 'kalapu' ), 'KALAPU began in the kitchen at Kodev Kalpitiya, a tented camp among the mangroves of Dutch Bay. Today we cook in the heart of Colombo, for delivery and pickup. The seafood still comes straight from the nets of the Kalpitiya fishing community.' ),
@@ -73,7 +111,7 @@ function kalapu_settings() {
 			),
 		),
 		'promo'    => array(
-			__( 'Home: promotion banner', 'kalapu' ),
+			__( 'Full page: promotion banner', 'kalapu' ),
 			array(
 				'promo_show'   => array( 'checkbox', __( 'Show the banner', 'kalapu' ), true ),
 				'promo_title'  => array( 'text', __( 'Title', 'kalapu' ), 'Feeding a crowd?' ),
@@ -84,7 +122,7 @@ function kalapu_settings() {
 			),
 		),
 		'steps'    => array(
-			__( 'Home: how ordering works', 'kalapu' ),
+			__( 'Full page: how ordering works', 'kalapu' ),
 			array(
 				'steps_title' => array( 'text', __( 'Title', 'kalapu' ), 'How ordering works' ),
 				'step1_title' => array( 'text', __( 'Step 1: title', 'kalapu' ), 'Choose your dishes' ),
@@ -96,7 +134,7 @@ function kalapu_settings() {
 			),
 		),
 		'gallery'  => array(
-			__( 'Home: Instagram gallery', 'kalapu' ),
+			__( 'Full page: Instagram gallery', 'kalapu' ),
 			array(
 				'insta_title'  => array( 'text', __( 'Title', 'kalapu' ), 'Follow our journey' ),
 				'insta_handle' => array( 'text', __( 'Handle', 'kalapu' ), '@kalapu.srilanka' ),

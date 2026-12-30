@@ -37,6 +37,7 @@ function kalapu_customize( $wp_customize ) {
 		'product'  => 'absint',
 		'gallery'  => 'kalapu_sanitize_ids',
 		'checkbox' => 'rest_sanitize_boolean',
+		'select'   => 'sanitize_key',
 	);
 	$wp_customize->add_panel(
 		'kalapu',
@@ -53,9 +54,10 @@ function kalapu_customize( $wp_customize ) {
 				'panel' => 'kalapu',
 			)
 		);
-		foreach ( $fields as $key => list( $type, $label, $default ) ) {
-			$name = "kalapu_$key";
-			$args = array(
+		foreach ( $fields as $key => $field ) {
+			list( $type, $label, $default ) = $field;
+			$name                           = "kalapu_$key";
+			$args                           = array(
 				'label'   => $label,
 				'section' => "kalapu_$id",
 			);
@@ -76,6 +78,14 @@ function kalapu_customize( $wp_customize ) {
 					$args + array(
 						'type'    => 'select',
 						'choices' => kalapu_product_choices(),
+					)
+				);
+			} elseif ( 'select' === $type ) {
+				$wp_customize->add_control(
+					$name,
+					$args + array(
+						'type'    => 'select',
+						'choices' => $field[3],
 					)
 				);
 			} else {

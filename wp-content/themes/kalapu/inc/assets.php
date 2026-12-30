@@ -29,7 +29,10 @@ function kalapu_assets() {
 	wp_enqueue_style( 'kalapu', get_theme_file_uri( 'assets/css/main.css' ), array(), kalapu_ver( 'assets/css/main.css' ) );
 	wp_enqueue_script( 'kalapu', get_theme_file_uri( 'assets/js/main.js' ), array(), kalapu_ver( 'assets/js/main.js' ), $defer );
 
-	if ( is_front_page() ) {
+	if ( kalapu_is_build() ) {
+		wp_enqueue_style( 'kalapu-build', get_theme_file_uri( 'assets/css/build.css' ), array( 'kalapu' ), kalapu_ver( 'assets/css/build.css' ) );
+		wp_enqueue_script( 'kalapu-build', get_theme_file_uri( 'assets/js/build.js' ), array( 'kalapu' ), kalapu_ver( 'assets/js/build.js' ), $defer );
+	} elseif ( is_front_page() ) {
 		wp_enqueue_style( 'kalapu-home', get_theme_file_uri( 'assets/css/home.css' ), array( 'kalapu' ), kalapu_ver( 'assets/css/home.css' ) );
 		wp_enqueue_script( 'kalapu-home', get_theme_file_uri( 'assets/js/home.js' ), array( 'kalapu' ), kalapu_ver( 'assets/js/home.js' ), $defer );
 	}
@@ -72,7 +75,7 @@ add_filter( 'wp_preload_resources', 'kalapu_preload' );
  * @return array
  */
 function kalapu_preload( $list ) {
-	foreach ( array( 'cormorant', 'dmsans' ) as $font ) {
+	foreach ( kalapu_is_build() ? array( 'gelasio', 'montserrat', 'inter' ) : array( 'cormorant', 'dmsans' ) as $font ) {
 		$list[] = array(
 			'href'        => get_theme_file_uri( "assets/fonts/$font.woff2" ),
 			'as'          => 'font',

@@ -58,6 +58,26 @@
 	.is-pinned .is-on .showcase__text { opacity: 1; transform: none; transition-delay: .25s; }
 }
 
+/* The same three dishes as a film that follows the scroll position. The photos stand in until it has loaded. */
+.showcase__film { display: none; }
+.showcase.is-film { height: 620vh; }
+.is-film .showcase__stage { position: sticky; top: 0; height: 100vh; overflow: hidden; background: var(--night); }
+.is-film .showcase__film { position: absolute; inset: var(--head) 0 0; display: block; width: 100%; height: calc(100% - var(--head)); object-fit: cover; object-position: 100% 50%; opacity: 0; transition: opacity .5s; }
+.is-film.is-ready .showcase__film { opacity: 1; }
+.is-film .showcase__stage::after { content: ""; position: absolute; inset: var(--head) 0 0; pointer-events: none; background: linear-gradient(to right, var(--night) 22%, transparent 37%), linear-gradient(var(--night), transparent 7%, transparent 90%, var(--night)); }
+.is-film .showcase__dish { position: absolute; inset: 0; display: block; margin: 0; pointer-events: none; }
+.is-film .showcase__photo { position: absolute; inset: var(--head) 0 0 26%; opacity: 0; transition: opacity .6s; }
+.is-film .showcase__photo img { height: 100%; aspect-ratio: auto; }
+.is-film:not(.is-ready) .is-near .showcase__photo { opacity: 1; }
+.is-film .showcase__text { position: absolute; z-index: 2; inset: var(--head) 68% 0 0; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding-right: 0; opacity: 0; transform: translateY(28px); transition: opacity .4s, transform .7s var(--ease); }
+.is-film .is-on .showcase__text { opacity: 1; transform: none; pointer-events: auto; }
+.is-film.is-tall .showcase__film, .is-film.is-tall .showcase__photo { inset: var(--head) 0 auto; height: min(90vw, 58vh); }
+.is-film.is-tall .showcase__stage::after { inset: var(--head) 0 auto; height: min(90vw, 58vh); background: linear-gradient(var(--night), transparent 10%, transparent 78%, var(--night)); }
+.is-film.is-tall .showcase__text { inset: calc(var(--head) + min(90vw, 58vh)) 0 auto; padding-right: var(--gut); }
+@media (min-width: 1600px) {
+	.is-film:not(.is-tall) .showcase__text { right: 63%; padding-left: calc((100vw - 1480px) / 2 + var(--gut)); }
+}
+
 /* Categories */
 .cats { position: relative; }
 .cats__list li { border-bottom: 1px solid var(--line); }

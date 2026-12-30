@@ -111,6 +111,38 @@ function kalapu_photo( $option, $file, $attr = array() ) {
 }
 
 /**
+ * Film for the three-dish section, or an empty array when the photos should be used.
+ *
+ * @return array Addresses with the keys wide and phone.
+ */
+function kalapu_showcase_film() {
+	if ( ! kalapu_opt( 'film_on' ) ) {
+		return array();
+	}
+	$wide = wp_get_attachment_url( (int) kalapu_opt( 'film_wide' ) );
+	if ( $wide ) {
+		$phone = wp_get_attachment_url( (int) kalapu_opt( 'film_phone' ) );
+		return array(
+			'wide'  => $wide,
+			'phone' => $phone ? $phone : $wide,
+		);
+	}
+	// The supplied film ends on the three supplied photos, so it only fits those.
+	for ( $i = 1; $i <= 3; $i++ ) {
+		if ( (int) kalapu_opt( "show{$i}_image" ) || ! kalapu_opt( "show{$i}_title" ) ) {
+			return array();
+		}
+	}
+	if ( ! file_exists( get_theme_file_path( 'assets/video/showcase.mp4' ) ) ) {
+		return array();
+	}
+	return array(
+		'wide'  => add_query_arg( 'ver', KALAPU_VERSION, get_theme_file_uri( 'assets/video/showcase.mp4' ) ),
+		'phone' => add_query_arg( 'ver', KALAPU_VERSION, get_theme_file_uri( 'assets/video/showcase-phone.mp4' ) ),
+	);
+}
+
+/**
  * Print a decorative icon. The control around it carries the label.
  *
  * @param string $name Icon.

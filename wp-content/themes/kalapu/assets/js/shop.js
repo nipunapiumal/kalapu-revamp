@@ -71,6 +71,47 @@
 
 	/* ---------- Dish form ---------- */
 
+	// Add without leaving the page, then open the drawer.
+	const order = ( form ) => form.addEventListener( 'submit', async ( e ) => {
+		const button = e.submitter || form.querySelector( '.single_add_to_cart_button, .bd-add' );
+		// Gateways can add their own buttons to this form. Leave those alone.
+		if ( ! shop.add || ! document.getElementById( 'site-cart' ) || ! button || ! button.matches( '.single_add_to_cart_button, .bd-add' ) || form.method !== 'post' ) {
+			return;
+		}
+		e.preventDefault();
+		if ( button.classList.contains( 'disabled' ) || button.classList.contains( 'loading' ) ) {
+			return;
+		}
+		const data = new FormData( form );
+		if ( button.name ) {
+			data.set( button.name, button.value );
+		}
+		let note = form.querySelector( '.dish-error' );
+		if ( ! note ) {
+			note = document.createElement( 'p' );
+			note.className = 'dish-error note note--bad';
+			note.setAttribute( 'role', 'alert' );
+			form.append( note );
+		}
+		note.hidden = true;
+		button.classList.add( 'loading' );
+		try {
+			const result = await send( shop.add, data );
+			if ( result.ok ) {
+				apply( result );
+				body.trigger( 'added_to_cart', [ result.fragments, result.cart_hash, $( button ) ] );
+			} else {
+				note.textContent = result.message || shop.text.error;
+				note.hidden = false;
+			}
+		} catch ( error ) {
+			note.textContent = shop.text.error;
+			note.hidden = false;
+		}
+		button.classList.remove( 'loading' );
+	} );
+	document.querySelectorAll( 'form.bd-form' ).forEach( order );
+
 	const form = document.querySelector( '.product form.cart' );
 	if ( form ) {
 		const total = form.querySelector( '.dish-total' );
@@ -116,44 +157,7 @@
 		needOne();
 		count();
 
-		form.addEventListener( 'submit', async ( e ) => {
-			const button = e.submitter || form.querySelector( '.single_add_to_cart_button' );
-			// Gateways can add their own buttons to this form. Leave those alone.
-			if ( ! shop.add || ! document.getElementById( 'site-cart' ) || ! button || ! button.matches( '.single_add_to_cart_button' ) || form.method !== 'post' ) {
-				return;
-			}
-			e.preventDefault();
-			if ( button.classList.contains( 'disabled' ) || button.classList.contains( 'loading' ) ) {
-				return;
-			}
-			const data = new FormData( form );
-			if ( button.name ) {
-				data.set( button.name, button.value );
-			}
-			let note = form.querySelector( '.dish-error' );
-			if ( ! note ) {
-				note = document.createElement( 'p' );
-				note.className = 'dish-error note note--bad';
-				note.setAttribute( 'role', 'alert' );
-				form.append( note );
-			}
-			note.hidden = true;
-			button.classList.add( 'loading' );
-			try {
-				const result = await send( shop.add, data );
-				if ( result.ok ) {
-					apply( result );
-					body.trigger( 'added_to_cart', [ result.fragments, result.cart_hash, $( button ) ] );
-				} else {
-					note.textContent = result.message || shop.text.error;
-					note.hidden = false;
-				}
-			} catch ( error ) {
-				note.textContent = shop.text.error;
-				note.hidden = false;
-			}
-			button.classList.remove( 'loading' );
-		} );
+		order( form );
 	}
 
 	/* ---------- Quantity buttons ---------- */
